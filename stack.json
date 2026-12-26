@@ -1,12 +1,12 @@
 {
   "version": 5,
-  "prev": "8a04a65851cb93e004a23ea7cc3138c71cda1ba4",
-  "head": "8753b06d5e68110b8e60249ed8dffde4f0d7487c",
-  "applied": [
+  "prev": "77a34612bb14ac7cd7cd50586a8f38e8be27adc9",
+  "head": "9c912b34f8242deeccd5d78fe28a140c0137b2ff",
+  "applied": [],
+  "unapplied": [
     "build-shared-library",
     "ezm7-external-flag"
   ],
-  "unapplied": [],
   "hidden": [],
   "patches": {
     "build-shared-library": {
