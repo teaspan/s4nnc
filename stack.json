@@ -1,19 +1,19 @@
 {
   "version": 5,
-  "prev": "4d92294ea98c3535d81b6e864d1fe13426cbf3b2",
-  "head": "fb72a7733a1ee49d4136f14905306a65f95adad2",
-  "applied": [],
-  "unapplied": [
+  "prev": "0594f02ed2f57478cc84fdc330d0ebaa9896895c",
+  "head": "12c4ec09916ec09919eb5f63c4673ada3ab44d77",
+  "applied": [
     "build-shared-library",
     "ezm7-external-flag"
   ],
+  "unapplied": [],
   "hidden": [],
   "patches": {
     "build-shared-library": {
-      "oid": "e441e7eec6b02cbd895404decff94dd4a114da99"
+      "oid": "12bd3795e3064bf04475234b41a62bc6cffcf1fd"
     },
     "ezm7-external-flag": {
-      "oid": "8753b06d5e68110b8e60249ed8dffde4f0d7487c"
+      "oid": "12c4ec09916ec09919eb5f63c4673ada3ab44d77"
     }
   }
 }
